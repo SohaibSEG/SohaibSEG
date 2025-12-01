@@ -24,13 +24,6 @@
 
 ---
 
-## 📈 GitHub Stats  
-
-![GitHub Stats Card](https://github-readme-stats.vercel.app/api?username=SohaibSEG&show_icons=true&theme=vue-dark&count_private=true)  
-![Top Languages Card](https://github-readme-stats.vercel.app/api/top-langs/?username=SohaibSEG&layout=compact&theme=vue-dark)  
-
----
-
 ## 📫 Connect with Me  
 
 [![GitHub followers](https://img.shields.io/github/followers/SohaibSEG?style=social)](https://github.com/SohaibSEG)  
