@@ -34,7 +34,7 @@
 ## 📫 Connect with Me  
 
 [![GitHub followers](https://img.shields.io/github/followers/SohaibSEG?style=social)](https://github.com/SohaibSEG)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=social&logo=linkedin)](https://www.linkedin.com/SohaibSEG) <!-- Replace with your LinkedIn link -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=social&logo=linkedin)](https://www.linkedin.com/in/sohaibseg/) <!-- Replace with your LinkedIn link -->
 
 ---
 
